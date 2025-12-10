@@ -1,0 +1,9 @@
+CPU: Apple M1
+OS: MacOS 14.2 (23C64)
+----------------------------------------------------------------------------------
+Iterations        |       Naive AES      |      TBox AES      |     Intrinsic AES (ARM NEON)
+10000000          |        3410 ms       |      828 ms        |        409 ms
+1000000           |        339 ms        |      83 ms         |        41 ms
+
+
+
